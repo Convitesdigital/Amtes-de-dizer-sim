@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<script>!function(i,n){i._plt=i._plt||(n&&n.timeOrigin?n.timeOrigin+n.now():Date.now())}(window,performance);</script>
+<link rel="preload" href="https://scripts.converteai.net/acf04ee5-fca2-4b84-9fa7-c41561101f43/players/6b2d142f60b2438b0ba9f01c/v4/player.js" as="script">
+<link rel="preload" href="https://scripts.converteai.net/lib/js/smartplayer-wc/v4/smartplayer.js" as="script">
+<link rel="preload" href="https://cdn.converteai.net/acf04ee5-fca2-4b84-9fa7-c41561101f43/6b2d1409e3f6b5a8e9705af1/main.m3u8" as="fetch">
+<link rel="dns-prefetch" href="https://cdn.converteai.net">
+<link rel="dns-prefetch" href="https://scripts.converteai.net">
+<link rel="dns-prefetch" href="https://images.converteai.net">
+<link rel="dns-prefetch" href="https://license.vturb.com">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Antes de Dizer SIM: veja antes de casar</title>
+<meta name="description" content="As conversas sobre fé, dinheiro, família e filhos que um casal cristão precisa de ter antes do casamento.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://scripts.converteai.net">
+<style>
+  :root{--fundo:#2b0f1e;--luz:#4a1a33;--texto:#fff7f2;--suave:#dcc3cd;--ouro:#f0c36a;--vivo:#ff4d5e}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{
+    background:radial-gradient(ellipse at 50% 0,var(--luz),var(--fundo) 65%) var(--fundo);
+    color:var(--texto);
+    font-family:Figtree,system-ui,sans-serif;
+    line-height:1.5;min-height:100vh;text-align:center;overflow-x:hidden;
+  }
+  main{
+    width:100%;max-width:760px;margin:0 auto;
+    padding:calc(env(safe-area-inset-top,0px) + clamp(20px,5vw,44px)) 16px 32px;
+  }
+  h1{
+    font-family:Fraunces,Georgia,serif;font-weight:700;
+    font-size:clamp(1.7rem,6.4vw,2.9rem);line-height:1.12;text-wrap:balance;
+  }
+  .sub{
+    color:var(--suave);font-size:clamp(.98rem,3.6vw,1.15rem);
+    max-width:36ch;margin:14px auto 0;text-wrap:balance;
+  }
+  .ao-vivo{
+    display:flex;align-items:center;justify-content:center;gap:9px;
+    margin:20px 0 14px;font-size:.95rem;
+  }
+  .ponto{
+    width:9px;height:9px;border-radius:50%;background:var(--vivo);
+    animation:pulso 1.6s infinite;
+  }
+  #contador{color:var(--ouro);font-weight:600;font-variant-numeric:tabular-nums}
+  @keyframes pulso{
+    0%{box-shadow:0 0 0 0 rgba(255,77,94,.7)}
+    100%{box-shadow:0 0 0 10px rgba(255,77,94,0)}
+  }
+  /* largura do vídeo; o botão do VTurb aparece por baixo */
+  .video{width:100%;max-width:400px;margin:0 auto}
+  .aviso{color:var(--suave);font-size:.9rem;margin-top:14px}
+  footer{
+    color:var(--suave);font-size:.78rem;
+    padding:0 16px calc(env(safe-area-inset-bottom,0px) + 24px);
+  }
+  @media (prefers-reduced-motion:reduce){.ponto{animation:none}}
+</style>
+</head>
+<body>
+<main>
+  <h1>E se a pessoa que amas não for a pessoa com quem deves casar? 
+    Descobre o que precisas de saber antes de dizer SIM.</h1>
+  <p class="sub"></p>
+
+  <p class="ao-vivo">
+    <span class="ponto" aria-hidden="true"></span>
+    <span><span id="contador">134</span> pessoas estão a assistir a este vídeo</span>
+  </p>
+
+  <div class="video">
+<vturb-smartplayer id="vid-6b2d142f60b2438b0ba9f01c" style="display: block; margin: 0 auto; width: 100%; max-width: 400px;"><div class="vturb-player-placeholder" style="position: relative; width: 100%; padding: 177.77777777777777% 0 0; z-index: 0; background-color: black;"></div></vturb-smartplayer> <script type="text/javascript"> var s=document.createElement("script"); s.src="https://scripts.converteai.net/acf04ee5-fca2-4b84-9fa7-c41561101f43/players/6b2d142f60b2438b0ba9f01c/v4/player.js", s.async=!0,document.head.appendChild(s); </script>
+  </div>
+
+  <p class="aviso"></p>
+</main>
+
+<footer></footer>
+
+<script>
+(function(){
+  var el = document.getElementById('contador');
+  var BASE = 134, MIN = 118, MAX = 167, CHAVE = 'vsl_contador';
+  var atual = BASE, tendencia = 1;
+
+  // mantém o número ao recarregar a página
+  try{
+    var guardado = parseInt(sessionStorage.getItem(CHAVE), 10);
+    if (guardado >= MIN && guardado <= MAX) atual = guardado;
+  }catch(e){}
+  el.textContent = atual;
+
+  function sorteio(a,b){ return Math.floor(Math.random()*(b-a+1))+a; }
+
+  function atualizar(){
+    if (!document.hidden){
+      // a tendência muda de vez em quando e puxa de volta nos extremos
+      if (Math.random() < 0.2) tendencia *= -1;
+      if (atual > BASE + 20) tendencia = -1;
+      if (atual < BASE - 9)  tendencia = 1;
+
+      var passo = Math.random() < 0.85 ? sorteio(1,2) : sorteio(3,5);
+      var direcao = Math.random() < 0.72 ? tendencia : -tendencia;
+      atual = Math.min(MAX, Math.max(MIN, atual + passo*direcao));
+      el.textContent = atual;
+      try{ sessionStorage.setItem(CHAVE, atual); }catch(e){}
+    }
+    setTimeout(atualizar, sorteio(2500,7000));
+  }
+  setTimeout(atualizar, sorteio(3000,6000));
+})();
+</script>
+</body>
+</html>
